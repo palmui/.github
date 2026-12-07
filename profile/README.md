@@ -88,7 +88,7 @@ The visual system is driven by CSS custom properties, with independent controls 
 
 | Dark themes | Light themes |
 | :--- | :--- |
-| Midnight · Graphite · Ember · Slate · Carbon | Smoke · Porcelain · Paper |
+| Midnight · Graphite · Ember · Slate · Carbon · Smoke | Porcelain · Paper |
 
 After installing the foundation packages from their source builds, import the token stylesheet before the shared CSS:
 
