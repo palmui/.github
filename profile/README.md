@@ -64,7 +64,7 @@ The Vue adapters reuse the independent packages rather than maintaining a second
 
 | Repository | Components and responsibilities |
 | :--- | :--- |
-| [**forms**](https://github.com/palmui/forms) | Input behavior, number and currency formatting, email, phone, OTP, password and search fields. |
+| [**forms**](https://github.com/palmui/forms) | Input behavior, number and currency formatting, email, phone, OTP, password, search, tags and MentionJS-powered mention fields. |
 | [**select**](https://github.com/palmui/select) | Single and multiple selection, asynchronous options, search, pagination and virtual rows. |
 | [**choice**](https://github.com/palmui/choice) | Choice chips, ratings, tone selection and category scrolling. |
 | [**slider**](https://github.com/palmui/slider) | Elastic and track sliders, decimal-safe stepping and range controls. |
@@ -73,14 +73,17 @@ The Vue adapters reuse the independent packages rather than maintaining a second
 | [**modal**](https://github.com/palmui/modal) | Dialogs, drawers, native top-layer integration and modal lifecycle. |
 | [**popover**](https://github.com/palmui/popover) | Anchored popovers, dropdown menus, tooltips and link previews. |
 | [**navigation**](https://github.com/palmui/navigation) | Tabs, pagination, tree views and navigation menus. |
-| [**disclosure**](https://github.com/palmui/disclosure) | Accordions and collapsible panels. |
+| [**disclosure**](https://github.com/palmui/disclosure) | Accordions, collapsible panels and animated swap panels. |
 | [**upload**](https://github.com/palmui/upload) | File and image upload, dropzones, validation, queues, progress and cancellation. |
 | [**table**](https://github.com/palmui/table) | Data tables, stable sorting, row selection and bulk actions. |
 | [**filters**](https://github.com/palmui/filters) | Typed filter expressions, nested conditions, serialization and data-filter editors. |
-| [**feedback**](https://github.com/palmui/feedback) | Consent, guided tours, timelines, checklists and progress models. |
-| [**cards**](https://github.com/palmui/cards) | Profile card presentation models and native rendering. |
+| [**feedback**](https://github.com/palmui/feedback) | Consent, guided tours, timelines, polls, checklists, progress and Notifys-powered toast notifications. |
+| [**cards**](https://github.com/palmui/cards) | Avatar, avatar group and profile card presentation models and native rendering. |
+| [**color-picker**](https://github.com/palmui/color-picker) | Color selection, opacity and CSS color input. |
+| [**carousel**](https://github.com/palmui/carousel) | Image carousel, looping, transitions and navigation controls. |
+| [**media**](https://github.com/palmui/media) | Video cards, embeds and playlists, image reveal, expanding galleries and Audio-powered playback views. |
 
-The dedicated repositories for [color-picker](https://github.com/palmui/color-picker), [carousel](https://github.com/palmui/carousel) and [media](https://github.com/palmui/media) are reserved for ongoing extraction. Their independent implementations are not yet available in those repositories.
+The MentionJS, Audio and Notifys integrations keep their original engines independent. Palm UI supplies themed styles and native/Vue lifecycle adapters; the engines retain ownership of editing, playback and notification behavior.
 
 ## Make it yours
 
