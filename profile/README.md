@@ -2,98 +2,40 @@
   <a href="https://palmui.github.io/">
     <img src="https://avatars.githubusercontent.com/u/353765730?v=4" width="104" alt="Palm UI logo">
   </a>
-
   <h1>Palm UI</h1>
-  <p><strong>One design system. Independent components. Multiple renderers.</strong></p>
-  <p>Design foundations and thoughtfully crafted UI components for the modern web.<br>Native JavaScript at the core, Vue 3 where you need it.</p>
-
-  <p>
-    <a href="https://palmui.github.io/"><strong>Explore the gallery</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/palmui/palmui.github.io/tree/main/docs/components">Component documentation</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/palmui/vue">Vue adapters</a>
-  </p>
-  <p><code>TypeScript</code> &nbsp; <code>Vanilla JS</code> &nbsp; <code>Vue 3.5+</code> &nbsp; <code>CSS custom properties</code></p>
+  <p>One visual system. Native JavaScript components and Vue 3.5+ adapters.</p>
+  <p><a href="https://palmui.github.io/"><strong>Explore the interactive gallery</strong></a> · <a href="https://github.com/palmui/palmui.github.io/tree/main/docs/components">Component guides</a> · <a href="https://github.com/palmui/vue">Vue packages</a></p>
 </div>
 
----
+Palm UI provides themed web controls, interactive components and independent TypeScript models. Use the CSS with native HTML, mount the DOM bindings in a JavaScript application, or integrate the Vue adapters. The gallery lets you compare the available renderers, adjust component options and copy usage examples.
 
-## Designed as a system, built as libraries
+## Choose a package
 
-Palm UI separates visual foundations, component behavior and framework rendering. Use the tokens and CSS on their own, enhance native HTML with independent TypeScript libraries, or compose your application with Vue components.
+| Foundations | Purpose |
+| --- | --- |
+| [Tokens](https://github.com/palmui/tokens) | Eight themes, CSS custom properties and typed token values |
+| [Styles](https://github.com/palmui/styles) | Buttons, fields, typography, avatars, surfaces and other CSS primitives |
+| [Core](https://github.com/palmui/core) | Stores, subscriptions and DOM lifecycle utilities |
+| [Vue](https://github.com/palmui/vue) | Vue 3.5+ component adapters |
 
-The goal is a consistent visual language without coupling the entire design system to a single framework.
+| Component family | Controls |
+| --- | --- |
+| [Forms](https://github.com/palmui/forms) | Text, number, currency, email, phone, OTP, password, search, tags and mentions |
+| [Select](https://github.com/palmui/select) | Single, multiple and cascading selection, country and time-zone selection |
+| [Choice](https://github.com/palmui/choice) · [Slider](https://github.com/palmui/slider) | Chips, ratings, tones, category scrolling, elastic and track sliders |
+| [Date picker](https://github.com/palmui/date-picker) · [Booking](https://github.com/palmui/booking) | Date/time/period selection, availability and appointment selection |
+| [Modal](https://github.com/palmui/modal) · [Popover](https://github.com/palmui/popover) | Dialogs, drawers, dropdowns, tooltips and link previews |
+| [Navigation](https://github.com/palmui/navigation) · [Disclosure](https://github.com/palmui/disclosure) | Tabs, pagination, trees, menus, accordions and swap panels |
+| [Upload](https://github.com/palmui/upload) · [Table](https://github.com/palmui/table) · [Filters](https://github.com/palmui/filters) | File selection and transfers, tabular data and typed filter expressions |
+| [Feedback](https://github.com/palmui/feedback) | Consent, tours, timelines, polls, checklists, indicators and notifications |
+| [Cards](https://github.com/palmui/cards) · [Color picker](https://github.com/palmui/color-picker) | Avatars, profile cards and color selection |
+| [Carousel](https://github.com/palmui/carousel) · [Media](https://github.com/palmui/media) | Carousels, image galleries, video and audio playback views |
 
-| Foundation | What it means |
-| :--- | :--- |
-| **Shared visual language** | Semantic design tokens and reusable CSS keep components consistent across renderers. |
-| **Framework-independent behavior** | State, algorithms and native DOM bindings live outside the Vue layer. |
-| **Composable packages** | Use the component families and styles your application needs instead of adopting everything at once. |
-| **Typed interfaces** | TypeScript contracts, explicit lifecycle management and separation of rendering from behavior. |
-| **Interaction quality** | Keyboard navigation, focus management, semantic markup and accessibility are part of component design. |
+Mention fields, audio and notifications integrate the independent [MentionJS](https://github.com/Shelamkoff/mentionjs), [Audio](https://github.com/Shelamkoff/audio) and [Notifys](https://github.com/Shelamkoff/notifys) engines.
 
-## Architecture
+## Apply a theme
 
-```text
-              Application
-          ┌─────────┴─────────┐
-          │                   │
-       Native DOM         Vue adapters
-          │                   │
-          └─────────┬─────────┘
-             Component libraries
-                      │
-                     Core
-
-   Tokens ──→ Shared CSS ──→ Component styles
-```
-
-The Vue adapters reuse the independent packages rather than maintaining a second implementation of their underlying algorithms. The same separation leaves room for future framework adapters without rewriting the design foundations.
-
-### Foundations & framework integration
-
-| Repository | Purpose |
-| :--- | :--- |
-| [**tokens**](https://github.com/palmui/tokens) | Semantic design tokens, eight themes, CSS variables and typed token metadata. |
-| [**styles**](https://github.com/palmui/styles) | Framework-independent CSS for typography, buttons, fields, selection controls, surfaces, avatars and more. |
-| [**core**](https://github.com/palmui/core) | Shared TypeScript state, subscription and lifecycle primitives. |
-| [**vue**](https://github.com/palmui/vue) | Vue 3.5+ adapters, independently organized workspaces and the aggregate Vue entry point. |
-
-### Component libraries
-
-| Repository | Components and responsibilities |
-| :--- | :--- |
-| [**forms**](https://github.com/palmui/forms) | Input behavior, number and currency formatting, email, phone, OTP, password, search, tags and MentionJS-powered mention fields. |
-| [**select**](https://github.com/palmui/select) | Single and multiple selection, asynchronous options, search, pagination and virtual rows. |
-| [**choice**](https://github.com/palmui/choice) | Choice chips, ratings, tone selection and category scrolling. |
-| [**slider**](https://github.com/palmui/slider) | Elastic and track sliders, decimal-safe stepping and range controls. |
-| [**date-picker**](https://github.com/palmui/date-picker) | Civil dates, calendar, wheel, time and period picker adapters. |
-| [**booking**](https://github.com/palmui/booking) | Appointment selection, availability contracts and time-slot controls. |
-| [**modal**](https://github.com/palmui/modal) | Dialogs, drawers, native top-layer integration and modal lifecycle. |
-| [**popover**](https://github.com/palmui/popover) | Anchored popovers, dropdown menus, tooltips and link previews. |
-| [**navigation**](https://github.com/palmui/navigation) | Tabs, pagination, tree views and navigation menus. |
-| [**disclosure**](https://github.com/palmui/disclosure) | Accordions, collapsible panels and animated swap panels. |
-| [**upload**](https://github.com/palmui/upload) | File and image upload, dropzones, validation, queues, progress and cancellation. |
-| [**table**](https://github.com/palmui/table) | Data tables, stable sorting, row selection and bulk actions. |
-| [**filters**](https://github.com/palmui/filters) | Typed filter expressions, nested conditions, serialization and data-filter editors. |
-| [**feedback**](https://github.com/palmui/feedback) | Consent, guided tours, timelines, polls, checklists, progress and Notifys-powered toast notifications. |
-| [**cards**](https://github.com/palmui/cards) | Avatar, avatar group and profile card presentation models and native rendering. |
-| [**color-picker**](https://github.com/palmui/color-picker) | Color selection, opacity and CSS color input. |
-| [**carousel**](https://github.com/palmui/carousel) | Image carousel, looping, transitions and navigation controls. |
-| [**media**](https://github.com/palmui/media) | Video cards, embeds and playlists, image reveal, expanding galleries and Audio-powered playback views. |
-
-The MentionJS, Audio and Notifys integrations keep their original engines independent. Palm UI supplies themed styles and native/Vue lifecycle adapters; the engines retain ownership of editing, playback and notification behavior.
-
-## Make it yours
-
-The visual system is driven by CSS custom properties, with independent controls for theme, density and corner radius.
-
-| Dark themes | Light themes |
-| :--- | :--- |
-| Midnight · Graphite · Ember · Slate · Carbon · Smoke | Porcelain · Paper |
-
-After installing the foundation packages from their source builds, import the token stylesheet before the shared CSS:
+After obtaining compatible source-built packages, load the tokens and shared CSS in a CSS-aware application:
 
 ```ts
 import '@palmui/tokens/palm.css';
@@ -101,52 +43,11 @@ import '@palmui/styles/index.css';
 ```
 
 ```html
-<section class="palm-ui"
-         data-palm-theme="midnight"
-         data-palm-density="compact"
-         data-palm-radius="smooth">
-  <button type="button" class="palm-ui-button palm-ui-button--primary">
-    Save changes
-  </button>
+<section class="palm-ui" data-palm-theme="midnight">
+  <button type="button" class="palm-ui-button palm-ui-button--primary">Save</button>
 </section>
 ```
 
-No Vue runtime is needed for these foundational styles. Interactive component packages provide their own bindings and styles where applicable.
+Themes: midnight, graphite, ember, slate, carbon, smoke, porcelain and paper. Adjust density and radius independently using the [token package](https://github.com/palmui/tokens).
 
-## Explore the components
-
-The [**interactive gallery**](https://palmui.github.io/) is the central showcase for Palm UI. It brings the component catalog, configurable playgrounds, code examples and API documentation together.
-
-- Compare Vue and Vanilla JS implementations where both renderers are available.
-- Explore themes, density, radius and responsive preview widths.
-- Inspect component states, interaction options and generated examples.
-- Read [component API documentation](https://github.com/palmui/palmui.github.io/tree/main/docs/components) directly from the source.
-
-The gallery includes production-build browser tests and Vue/Vanilla visual regression checks for covered scenarios. These help keep behavior, geometry and styling consistent as components move into independent packages.
-
-## Development & availability
-
-Palm UI is under active development. Components are being extracted into independent repositories and integrated into the gallery; coverage varies by package and renderer. Until npm releases are available, follow each package's build instructions or use pinned source revisions and locally packed archives.
-
-To run the gallery from source, install Git, Node.js 24 and npm:
-
-```sh
-git clone https://github.com/palmui/palmui.github.io.git
-cd palmui.github.io
-npm run bootstrap
-npm run dev
-```
-
-The bootstrap script builds dependencies from pinned public commits. See the [gallery repository](https://github.com/palmui/palmui.github.io) for production build and test commands.
-
-Report issues or propose improvements in the repository responsible for the relevant component. Consult each repository for its license and contribution details.
-
----
-
-<div align="center">
-  <strong>Independent by architecture. Consistent by design.</strong>
-  <br>
-  <a href="https://github.com/orgs/palmui/repositories">All repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://palmui.github.io/">Palm UI gallery</a>
-</div>
+The gallery runs a pinned set of source-built packages. See each package for its API, requirements and license; registry availability is not assumed.
